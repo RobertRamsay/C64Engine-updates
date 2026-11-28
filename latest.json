@@ -1,6 +1,6 @@
 {
-    "version": "1.4.8",
+    "version": "1.4.9",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Bounce enemies can pick a Random way (Enemies page). Fixes: games with one-way tiles and Patrol, then chase enemies build again (no more 'Branch too far'), and (Pro) dynamite set up only for tile sets works again."
+    "notes": "Text boxes: select letters (Shift + arrows, drag, Shift + click, Ctrl/Cmd+A) and Copy / Cut / Paste. Typing stays quick in big projects, and clicking another tile while typing a name no longer renames it too. (Pro) Tile sets: Map page paste shows the right tiles past 63 and uses the level's own set's tiles; Items, Tools and Find number tiles per set."
 }
