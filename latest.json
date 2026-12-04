@@ -1,6 +1,6 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.2",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Animated heroes: the platform games' heroes walk, jump, fall and land, with a new Landing animation. (Pro) Parts: a game in several parts on one disk. Vertical scrolling can flip between rooms; map edges Stop / Lose a life / Wrap. Map page wheel zoom and per-level zoom, tile Copy / Paste, drag to reorder, random sounds, and a memory bar breakdown."
+    "notes": "Now on Linux too. Locked tiles: How many of the item, and Opens by itself (Coin Gates demo). Fixes: stuck after wrapping round a map edge, springs under one foot. Plus 1.5.1's music tempo and .SID crackle fixes and tile colour modes."
 }
