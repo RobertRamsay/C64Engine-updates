@@ -1,6 +1,6 @@
 {
-    "version": "1.5.3",
+    "version": "1.5.4",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Music keeps time when a game runs slow. Your .SID tune: notes restart properly, switch its voices off for sound effects; sound effects can use voice 3. MOD import pitch and tempo fixed. Power-up tiles in every map game. Dynamite now gives an enemy's full points and counts it for the goal. Undo and Redo go to where the change was made."
+    "notes": "More .SID tunes for Level complete, Game over, You win and Level start. Keep a voice for sound effects on the title screen and in the game. Shot sounds for each enemy and shooting tile. Import sounds from another project. Fix: lowering a note's volume no longer makes it fade out."
 }
