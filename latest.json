@@ -1,6 +1,6 @@
 {
-    "version": "1.5.4",
+    "version": "1.5.5",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "More .SID tunes for Level complete, Game over, You win and Level start. Keep a voice for sound effects on the title screen and in the game. Shot sounds for each enemy and shooting tile. Import sounds from another project. Fix: lowering a note's volume no longer makes it fade out."
+    "notes": "Shots can start from the middle of the player's picture (World page, Weapon & shots), so a double shot fired beside a wall or along a floor no longer loses a shot. Fix: with a .SID tune, a sound effect no longer turns the music up to full volume."
 }
