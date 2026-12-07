@@ -1,6 +1,6 @@
 {
-    "version": "1.5.2",
+    "version": "1.5.3",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Now on Linux too. Locked tiles: How many of the item, and Opens by itself (Coin Gates demo). Fixes: stuck after wrapping round a map edge, springs under one foot. Plus 1.5.1's music tempo and .SID crackle fixes and tile colour modes."
+    "notes": "Music keeps time when a game runs slow. Your .SID tune: notes restart properly, switch its voices off for sound effects; sound effects can use voice 3. MOD import pitch and tempo fixed. Power-up tiles in every map game. Dynamite now gives an enemy's full points and counts it for the goal. Undo and Redo go to where the change was made."
 }
