@@ -2,5 +2,5 @@
     "version": "1.5.7",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Fix: a platform game with a solid moving block plus dynamite, or moving blocks that shots break, no longer fails to build with \"Label 'bkc_x' defined twice\"."
+    "notes": "The Music page's Mine tab is now called User, and each loop there says built-in or yours. Fix: a platform game with a solid moving block plus dynamite, or moving blocks that shots break, no longer fails to build with \"Label 'bkc_x' defined twice\"."
 }
