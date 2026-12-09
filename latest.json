@@ -1,6 +1,6 @@
 {
-    "version": "1.5.5",
+    "version": "1.5.6",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Shots can start from the middle of the player's picture (World page, Weapon & shots), so a double shot fired beside a wall or along a floor no longer loses a shot. Fix: with a .SID tune, a sound effect no longer turns the music up to full volume."
+    "notes": "Moving blocks that shots break (Map page, Shots, Pro): the tile that is hit, or the whole block crumbling outwards, with hits needed and your own break tiles; new Moves choice Stays put, and a Breakable Walls demo. Tiles that shoot can have shots of their own (Tiles page, Pro). Fixes: moving block tile lists show only the level's tile set; dynamite under a moving block; MOD save and import keeps pitches, speed and loop names."
 }
