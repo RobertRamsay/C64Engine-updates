@@ -1,6 +1,6 @@
 {
-    "version": "1.5.7",
+    "version": "1.5.8",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "The Music page's Mine tab is now called User, and each loop there says built-in or yours. Fix: a platform game with a solid moving block plus dynamite, or moving blocks that shots break, no longer fails to build with \"Label 'bkc_x' defined twice\"."
+    "notes": "Fix: with Shots start from the player's middle on, a double shot beside a wall now keeps both shots. Thank you all for your support! From here on C64 Engine gets mostly optimisation and bug fixes; to go further, the C64 Dev Machine is the way forward."
 }
