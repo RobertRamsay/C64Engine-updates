@@ -1,6 +1,6 @@
 {
-    "version": "1.5.8",
+    "version": "1.5.9",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Fix: with Shots start from the player's middle on, a double shot beside a wall now keeps both shots. Thank you all for your support! From here on C64 Engine gets mostly optimisation and bug fixes; to go further, the C64 Dev Machine is the way forward."
+    "notes": "New: losing a life can keep what was collected (World page: What was collected) - up to the last checkpoint, or for good. Faster games: unused slope tiles no longer slow enemies down, and animated tiles no longer all step in the same frame. The budget meter now counts enemies on the busiest screen. Thank you MontyMole1976!"
 }
