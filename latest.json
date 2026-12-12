@@ -1,6 +1,6 @@
 {
-    "version": "1.5.9",
+    "version": "1.6.0",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "New: losing a life can keep what was collected (World page: What was collected) - up to the last checkpoint, or for good. Faster games: unused slope tiles no longer slow enemies down, and animated tiles no longer all step in the same frame. The budget meter now counts enemies on the busiest screen. Thank you MontyMole1976!"
+    "notes": "New: the mouse wheel no longer changes colours on colour pickers, so scrolling a page can't recolour things by accident. Smoother typing: quick key presses are no longer skipped in text boxes, the Code page, Screens and Bitmaps, and held keys repeat steadily. Thank you Alex381!"
 }
