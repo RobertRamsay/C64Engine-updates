@@ -1,6 +1,6 @@
 {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "New: the mouse wheel no longer changes colours on colour pickers, so scrolling a page can't recolour things by accident. Smoother typing: quick key presses are no longer skipped in text boxes, the Code page, Screens and Bitmaps, and held keys repeat steadily. Thank you Alex381!"
+    "notes": "Top-down games can move a tile at a time (World page) - the player and the monsters glide tile to tile; try the Grid Maze demo. Fix: double shots no longer lost against a right-hand wall, a floor or a corner. And new versions are now hard to miss."
 }
