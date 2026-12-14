@@ -1,6 +1,6 @@
 {
-    "version": "1.6.1",
+    "version": "1.6.2",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Top-down games can move a tile at a time (World page) - the player and the monsters glide tile to tile; try the Grid Maze demo. Fix: double shots no longer lost against a right-hand wall, a floor or a corner. And new versions are now hard to miss."
+    "notes": "Timed hazards: animated tiles can be Deadly on some frames only - spikes that pop up, lightning that switches on and off (Tiles page, Pro). Still turrets can turn to face the player, and enemy shots can come at random times (Enemies page). Try the Timed Hazards demo. Also: a game in parts on one EasyFlash cartridge, and shooter fixes (lasers line up with the ship, no death at the end of the map)."
 }
