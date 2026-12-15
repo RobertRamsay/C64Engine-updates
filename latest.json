@@ -1,6 +1,6 @@
 {
-    "version": "1.6.2",
+    "version": "1.6.3",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Timed hazards: animated tiles can be Deadly on some frames only - spikes that pop up, lightning that switches on and off (Tiles page, Pro). Still turrets can turn to face the player, and enemy shots can come at random times (Enemies page). Try the Timed Hazards demo. Also: a game in parts on one EasyFlash cartridge, and shooter fixes (lasers line up with the ship, no death at the end of the map)."
+    "notes": "Pause and restart keys (Home page): P pauses, RUN/STOP while paused goes back to the title. Sounds for timed hazards as they turn deadly, and for moving blocks as they set off and break. Deadly tiles can hurt only where they are drawn. Sprite hot spots set where the player's shots start. A big 6502 code window on the Build page with Find, Go to and hover help. Smaller, faster games: engine code a game can't use is left out. Fix: Keep its colour with a tall scrolling window no longer fails to build."
 }
