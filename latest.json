@@ -1,6 +1,6 @@
 {
-    "version": "1.6.3",
+    "version": "1.6.4",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Pause and restart keys (Home page): P pauses, RUN/STOP while paused goes back to the title. Sounds for timed hazards as they turn deadly, and for moving blocks as they set off and break. Deadly tiles can hurt only where they are drawn. Sprite hot spots set where the player's shots start. A big 6502 code window on the Build page with Find, Go to and hover help. Smaller, faster games: engine code a game can't use is left out. Fix: Keep its colour with a tall scrolling window no longer fails to build."
+    "notes": "Turrets can point where they shoot: turn left or right as they fire, or a picture for each of the 8 ways. The Bitmaps Text tool types in the game's own characters, hi-res or multicolour. New demos: Aiming Turrets, Bitmap Text and Soldiers. Fixes: a bottom HUD with vertical scrolling no longer shows a row twice at C64 Ultimate turbo speeds; slow enemies play their walk; the right enemy pictures with turret aiming on; no Sprites page crash clicking from a sprite with a hot spot."
 }
