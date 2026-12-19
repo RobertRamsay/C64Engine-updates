@@ -1,6 +1,6 @@
 {
-    "version": "1.6.4",
+    "version": "1.6.5",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Turrets can point where they shoot: turn left or right as they fire, or a picture for each of the 8 ways. The Bitmaps Text tool types in the game's own characters, hi-res or multicolour. New demos: Aiming Turrets, Bitmap Text and Soldiers. Fixes: a bottom HUD with vertical scrolling no longer shows a row twice at C64 Ultimate turbo speeds; slow enemies play their walk; the right enemy pictures with turret aiming on; no Sprites page crash clicking from a sprite with a hot spot."
+    "notes": "Seven Gravity settings for platform games, from Heavy to Very floaty, with a line that says how high and how long the jump is. Player speed in quarters (1.25, 1.5, 1.75...) for platform, top-down and shoot-em-up games, and platform games can give the player its own Speed in the air. Games made with the old settings play as before. Linux: the window fills the screen at full scale."
 }
