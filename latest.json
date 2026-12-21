@@ -1,6 +1,6 @@
 {
-    "version": "1.6.5",
+    "version": "1.6.6",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Seven Gravity settings for platform games, from Heavy to Very floaty, with a line that says how high and how long the jump is. Player speed in quarters (1.25, 1.5, 1.75...) for platform, top-down and shoot-em-up games, and platform games can give the player its own Speed in the air. Games made with the old settings play as before. Linux: the window fills the screen at full scale."
+    "notes": "Rolling boulders: a platform game's Moving platform can stop at the end of its way (Stops there, Stops then safe, Disappears) and wait until the player comes near (Starts within) - see the new Boulder Run demo. The Bitmaps Text tool can start A and 0 at any character. The Build page warns when your emulator isn't VICE 3.9, and C64EMUL8R can play your games too."
 }
