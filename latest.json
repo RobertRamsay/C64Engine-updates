@@ -1,6 +1,6 @@
 {
-    "version": "1.6.7",
+    "version": "1.6.8",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Design your own HUD (Pro, UI page) in every kind of game: a panel of up to 8 rows that you paint yourself, with bars, a row of hearts, changing pictures and big digits. Isometric games get the UI page for the first time. See the new Dungeon Panel and Keep Corners demos. Fixed: a HUD at the bottom of an up/down scrolling game could flicker on its first line."
+    "notes": "Continue: the game over screen can offer to carry on from the same level. Closed doors: an exit can show a closed door until it opens - see the new Closed Door demo. Logic page: NOT on IF lines, counter checks, and a Set the counter to action. White border flashes now carry a flicker warning. Fixed: Undo could get stuck after changing the HUD."
 }
