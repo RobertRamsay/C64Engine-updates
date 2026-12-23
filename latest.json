@@ -1,6 +1,6 @@
 {
-    "version": "1.6.8",
+    "version": "1.7.0",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Continue: the game over screen can offer to carry on from the same level. Closed doors: an exit can show a closed door until it opens - see the new Closed Door demo. Logic page: NOT on IF lines, counter checks, and a Set the counter to action. White border flashes now carry a flicker warning. Fixed: Undo could get stuck after changing the HUD."
+    "notes": "Messages and questions: the Logic page can show a message in a box, or ask a question with up to 4 answers and act on the pick. Variables: your own numbers, such as gold or keys (single-screen games). Bosses: a name, a health bar and their own music (map games). Fixed: the studio stopped when you opened Shooting on the Enemies page of an isometric game."
 }
