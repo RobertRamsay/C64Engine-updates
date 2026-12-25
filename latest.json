@@ -1,6 +1,6 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Messages and questions: the Logic page can show a message in a box, or ask a question with up to 4 answers and act on the pick. Variables: your own numbers, such as gold or keys (single-screen games). Bosses: a name, a health bar and their own music (map games). Fixed: the studio stopped when you opened Shooting on the Enemies page of an isometric game."
+    "notes": "Scenes (Pro, map games): cutscenes with a picture and text that types itself out, before a level, after a level or when the game is complete. New demo: The Night Thief. A new logo and icon. Fixed: music played at double speed on level screens with a bitmap strip, and on titles with a bitmap at the top and characters under it. If you slowed a song down for this, set its speed back."
 }
