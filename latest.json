@@ -1,6 +1,6 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Scenes (Pro, map games): cutscenes with a picture and text that types itself out, before a level, after a level or when the game is complete. New demo: The Night Thief. A new logo and icon. Fixed: music played at double speed on level screens with a bitmap strip, and on titles with a bitmap at the top and characters under it. If you slowed a song down for this, set its speed back."
+    "notes": "Power bar (Pro, shoot-em-ups): pickups move a light along a row of power-ups, and the space bar or a double tap of fire takes the one that is lit. Charged shot (Pro, map games): hold fire to fill the beam, let go to shoot it. Both can go on your own HUD with one button. New demo: Power Bar. A new Jump Quest title picture. Fixed: destroyed enemies flashed in their first picture, and a text title could be black in a game with its own HUD, and tiles that roll sideways could flash the wrong colour."
 }
