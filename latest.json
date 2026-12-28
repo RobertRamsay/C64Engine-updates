@@ -1,6 +1,6 @@
 {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Power bar (Pro, shoot-em-ups): pickups move a light along a row of power-ups, and the space bar or a double tap of fire takes the one that is lit. Charged shot (Pro, map games): hold fire to fill the beam, let go to shoot it. Both can go on your own HUD with one button. New demo: Power Bar. A new Jump Quest title picture. Fixed: destroyed enemies flashed in their first picture, and a text title could be black in a game with its own HUD, and tiles that roll sideways could flash the wrong colour."
+    "notes": "Enemies can catch fire: where they were hit, or burning, jumping up and falling off the screen (Enemies page, When destroyed). New demo: Burning Soldiers. Fixed: a renamed game could go on building to its old file name. Better on small screens: texts and buttons are no longer cut off. Fixed: some games with many features failed to build with Branch too far. A PDF manual comes with the studio."
 }
