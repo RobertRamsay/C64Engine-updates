@@ -1,6 +1,6 @@
 {
     "version": "1.9.1",
     "lite_url": "https://polytricity.itch.io/c64-engine",
-    "pro_url": "https://polytricity.itch.io/c64-engine",
-    "notes": "Enemies can catch fire: where they were hit, or burning, jumping up and falling off the screen (Enemies page, When destroyed). New demo: Burning Soldiers. Fixed: a renamed game could go on building to its old file name. Better on small screens: texts and buttons are no longer cut off. Fixed: some games with many features failed to build with Branch too far. A PDF manual comes with the studio."
+    "pro_url": "https://itch.io/my-purchases",
+    "notes": "Pro owners: this update is free, don't pay again. Get it opens My purchases on itch.io: log in there to download it. Bought without an account? Use the link in the email itch.io sent you when you paid.\n\nEnemies can catch fire: where they were hit, or burning, jumping up and falling off the screen (Enemies page, When destroyed). New demo: Burning Soldiers. Fixed: a renamed game could go on building to its old file name. Better on small screens: texts and buttons are no longer cut off. Fixed: some games with many features failed to build with Branch too far. A PDF manual comes with the studio."
 }
