@@ -1,6 +1,6 @@
 {
-    "version": "1.9.3",
+    "version": "1.9.4",
     "lite_url": "https://polytricity.itch.io/c64-engine",
     "pro_url": "https://itch.io/my-purchases",
-    "notes": "Pro owners: this update is free, don't pay again. Get it opens My purchases on itch.io: log in there to download it. Bought without an account? Use the link in the email itch.io sent you when you paid.\n\nNew demo, Launch Day (Pro): one game in four parts, two platformers and two shooters. Parallax tiles (Pro) now go up and down too. Play with a 1351 mouse. Hold fire to stand and aim in top-down games. Up to 64 enemy types (Pro). Fixed: in Lite, the soldiers and turrets in three of the demos were invisible; Home's Play on a packed game; Undo on the Enemies page."
+    "notes": "Pro owners: this update is free, don't pay again. Get it opens My purchases on itch.io: log in there to download it. Bought without an account? Use the link in the email itch.io sent you when you paid.\n\nMap games take less memory by themselves: unused sprites are left out, and big maps can use the room the sprites came in. Death animations of your own. Power bar weapons with their own settings, and Missile, Ripple and Split shot (Pro). Six new filter instruments. Extra life from 1,000 points. Fixed: in games with rooms, some enemies appeared after the room did."
 }
